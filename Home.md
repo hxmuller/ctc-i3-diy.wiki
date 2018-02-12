@@ -1,0 +1,17 @@
+# Objective
+
+All information used in building, setup, and calibration of  the CTC I3 DIY 3d printer will be added to this wiki. Any files used will be saved within this project and its directory structure.
+
+# Computing platform
+
+The information contained in this wiki is specific to a Debian GNU/Linux (Jessie) amd64 installation. But much of it may apply to other computing platforms.
+
+# Table of Contents
+
+1. Printer Build
+2. Software Setup
+3. Calibration
+4. Use
+
+
+
