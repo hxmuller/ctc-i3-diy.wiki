@@ -8,7 +8,7 @@ The information contained in this wiki is specific to a Debian GNU/Linux (Jessie
 
 # Table of Contents
 
-1. Printer Build
+1. [Printer Build](https://github.com/hxmuller/ctc-i3-diy/wiki/Printer-Build)
 2. Software Setup
 3. Calibration
 4. Use
