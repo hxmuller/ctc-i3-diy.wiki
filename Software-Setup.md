@@ -49,6 +49,24 @@ The following lines were modified:
 
 No other changes were made to boards.txt
 
+# Host Software
+
+## Pronterface
+
+### Installation
+
+Pronterface is a graphical host software interface for 3D Printers. It is available in Debian Stretch (9), not in Jessie or earlier. To use in Jessie or  earlier it is required to run from sources.
+
+If using Debian Stretch, it may be installed by using the following:
+
+```
+$ sudo apt-get install printrun
+```
+
+### Configuration
+
+No configuration required to use.
+
 # Design
 
 Software required to design your pieces to be printed, which produce stl files for input into slicing software. If not designing, there are [other resources](https://www.printspace3d.com/10-alternative-websites-to-thingiverse-com/) you can use to get models to print.
