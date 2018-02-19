@@ -53,7 +53,7 @@ No other changes were made to boards.txt
 
 ### Arduino usage
 
-I start it in a terminal using the following:
+Plug the usb cable between the host and the printer, then start it in a terminal using the following:
 
 ```
 $ arduino &
@@ -61,7 +61,14 @@ $ arduino &
 
 When first used, select the now available board:
 
-  Tools > Board > GT2560 Rev. A w/ ATmega2560
+```
+Tools > Board > GT2560 Rev. A w/ ATmega2560
+```
+Then select the appropriate serial port,  modify the below per your local environment:
+
+```
+Tools > Serial Port > /dev/ttyUSB0
+```
 
 # Host Software
 
