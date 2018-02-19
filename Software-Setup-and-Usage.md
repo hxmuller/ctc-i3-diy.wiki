@@ -2,7 +2,11 @@
 
 ## Arduino IDE
 
-An integrated development environment (IDE) allowing you to create, edit, compile, and upload code to Arduino boards and clones. My personal usage is limited to code compiling and uploading, as I prefer to edit outside of the IDE.
+An integrated development environment (IDE) allowing you to create, edit, compile, and upload code to Arduino boards and clones. arduino-core also includes avrdude, a command line tool described by the Debian packaging system as:
+
+> AVRDUDE is an open source utility to download/upload/manipulate the ROM and EEPROM contents of AVR microcontrollers using the in-system programming technique (ISP).
+
+avrdude usage will be discussed separately in Firmware Blob Backup and Restore.
 
 ### Installation
 
