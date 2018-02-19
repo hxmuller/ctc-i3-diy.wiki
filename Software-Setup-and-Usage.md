@@ -10,7 +10,7 @@ avrdude usage will be discussed separately in [Firmware Blob Backup and Restore]
 
 ### Installation
 
-The version supplied by Debian Jessie is 1.0.5 and may be installed using the following command:
+The version supplied by Debian GNU/Linux 9 (stretch), is 1.0.5 and may be installed using the following command:
 
 ```
 $ sudo apt-get install arduino arduino-core
@@ -93,13 +93,13 @@ To compile and upload the sketch:
 
 # Host Software
 
-## Pronterface
+## Pronterface (printrun)
+
+Pronterface is a graphical host software interface for 3D Printers useful for printer setup and calibration. It is available in Debian GNU/Linux 9 (stretch), not in Jessie or earlier. The version installed by Debian GNU/Linux 9 (stretch), is 2015.03.10
 
 ### Installation
 
-Pronterface is a graphical host software interface for 3D Printers. It is available in Debian Stretch (9), not in Jessie or earlier. To use in Jessie or  earlier it is required to run from sources.
-
-If using Debian Stretch, it may be installed by using the following:
+To use in Jessie or  earlier it is required to run from sources. If using Debian GNU/Linux 9 (stretch), it may be installed by using the following:
 
 ```
 $ sudo apt-get install printrun
@@ -107,7 +107,36 @@ $ sudo apt-get install printrun
 
 ### Configuration
 
-No configuration required to use.
+Configuration prior to usage is not required
+
+### Usage
+
+Plug the usb cable between the host and the printer, then start it in a terminal using the following:
+
+```
+$ pronterface &
+```
+
+### Post-installation Configuration
+
+Select port: /dev/ttyUSB0 (modify if different)
+
+Select correct speed: 250000
+
+Modify the following settings:
+
+```
+Settings > Options > Printer Settings
+
+* Serial Port: /dev/ttyUSB0
+* Baud Rate: 250000
+* RPC Server: [uncheck box]
+* Width: 191
+* Depth: 184
+* Height: 194
+* Y Offset: -17.00
+```
+
 
 # Design
 
