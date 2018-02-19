@@ -28,9 +28,13 @@ ERROR: The item Names for 8 and 9 are switched.
 
 ERROR: Item 13 should be labeled power socket and switch, with wiring.
 
+ERROR: Item 29, 30, 32, and 33 misspelled Assembly in the Name field.
+
+ERROR: Item 31 is an LCD2004 with switch assembly, not an LED.
+
 ERROR: The pictures for A2 and A3 in the Bill of Materials do not accurately represent the parts, use the pictures on page 5 as a guide.
 
-ADDITIONAL: Also received but not identified in the Bill of Materials was an M3 x 16mm button-head cap screw. If memory is correct, it was attached to the XZ frame when received with a washer and a nut.
+OMISSION: Also received but not identified in the Bill of Materials was an M3 x 16mm button-head cap screw. If memory is correct, it was attached to the XZ frame when received with a washer and a nut.
 
 # Frame Assembly (page 5-6)
 
@@ -42,13 +46,15 @@ EXCEPTION: When attaching the right side frame member (A3) to the XZ frame (A1),
 
 The instructions were sufficient. Ignore the fact that the picture only displays 2 support columns installed, do install all 4 per the instructions.
 
-# Power Supply and Power Switch/Socket Attachment to Right side frame (page 6-7)
+# Power Supply and Power Switch/Socket Attachment to Right side frame (page 6-7) and Wiring
 
 ERROR: The instructions should refer to the A3 assembly (Right side frame), not A2.
 
 ERROR: The instructions should read "power supply", not "motherboard".
 
-EXCEPTION: When attaching the power supply to the outside face of the right side frame (A3), you will only end up with two connection points. As you are looking at the power supply on the right side frame, the power supply is attached at the top left, and at the bottom right. There is a slot on the bottom right of the power supply and no hole for a screw to go through on the right side frame. Place blue painters tape on either side where the slot is to protect the plywood while drilling through it. Place the top left screw through the power supply and the right side frame and secure it loosely with a nut. slide it down to the bottom of the slot in the frame where it will rest, then mark the tape at the top of the slot at the bottom right of the power supply. Remove the power supply, then drill the hole. Afterwards the power supply may be secured to the right side frame.
+ERROR/OMISSION: When attaching the power supply to the outside face of the right side frame (A3), you will only end up with two connection points. As you are looking at the power supply on the right side frame, the power supply is attached at the top left, and at the bottom right. There is a slot on the bottom right of the power supply and no hole for a screw to go through on the right side frame. Place blue painters tape on either side where the slot is to protect the plywood while drilling through it. Place the top left screw through the power supply and the right side frame and secure it loosely with a nut. slide it down to the bottom of the slot in the frame where it will rest, then mark the tape at the top of the slot at the bottom right of the power supply. Remove the power supply, then drill the hole. Afterwards the power supply may be secured to the right side frame.
+
+OMISSION: It  does not explicitly state to do so here, but the Power Switch/Socket assembly is to be connected to the Power Supply at this time, using Figure 7.3 on page 7 as a guide. The cable can be run down the right side of the power supply and through a hole in the right side frame to the back of the switch/socket assembly.
 
 # Motherboard attachment to Left side frame (page 7-8)
 
@@ -60,5 +66,13 @@ Otherwise mount the control board (motherboard) as shown in the instructions.
 
 ERROR: There are too many errors to point out. 
 
-Instead of the printer manual, refer to page 6 of the GT2560 User Manual. A copy of the GT2560 User Manual is included in the documents folder in the project, otherwise you can find it online. The GT2560 User Manual more clearly labels the ports on the control board. The only information missing from the GT2560 User Manual, is the stepper driver module sockets are not labeled, but they do line up closely with the stepper motor power sockets. If the board is oriented with the power supply socket at the top, then the stepper driver module sockets at the bottom of the board, from left to right are Extruder 2, Extruder 1, Z-axis, Y-axis, and X-axis. You should have modules in the four right sockets, only the left most socket should be  empty.
+Instead of the printer manual, refer to page 6 of the GT2560 User Manual. A copy of the GT2560 User Manual is included in the documents folder in the project, otherwise you can find it online. The GT2560 User Manual more clearly labels the ports on the control board. The only information missing from the GT2560 User Manual, is the stepper driver module sockets are not labeled, but they do line up closely with the stepper motor power sockets. If the board is oriented with the power supply socket (12V-24V) at the top, then the stepper driver module sockets at the bottom of the board, from left to right are Extruder 2, Extruder 1, Z-axis, Y-axis, and X-axis. You should have modules in the four right sockets, only the left most socket should be  empty. The printer only has one extruder, so Extruder 2 is not required.
+
+# Attach Power Supply to Control Board (page 11)
+
+ERROR: The manual incorrectly identifies the board to power supply (PSU) cable as 18, it is 19.
+
+OMISSION: The manual does not identify the routing path for the power cable between the PSU and control board.
+
+Run the cable from the Left side frame, through the round hole at the top across the XZ frame and through the round hole at the top of the Right side frame, then connect the terminal connectors to the PSU as shown in Figure 17, and connect the other end to the 12V-24V socket on the controller board.
 
