@@ -50,6 +50,7 @@ The following lines were modified:
 
 * The name is modified to explicitly name the GT2560 Rev. A board. 
 * The upload.speed is changed to 57600, it will not communicate at a higher rate.
+* In all lines, replaced leading "mega2560" with "gt2560"
 
 No other changes were made to boards.txt
 
