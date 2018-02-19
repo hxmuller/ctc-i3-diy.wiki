@@ -77,6 +77,13 @@ To open the firmware sketch:
 ```
 File > Open > [Navigate to firmware sketch (.ino file)] > Open
 ```
+
+To verify and compile the sketch:
+
+```
+[Ctrl] R
+```
+
 To compile and upload the sketch:
 
 ```
