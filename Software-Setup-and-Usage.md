@@ -25,12 +25,12 @@ The 'Arduino Mega 2560 or Mega ADK' section of the original boards.txt file is c
 gt2560.name=GT2560 Rev. A w/ATmega2560
 
 gt2560.upload.protocol=wiring
-gt2560.upload.maximum_size=262144
+gt2560.upload.maximum_size=258048
 gt2560.upload.speed=57600
 
 gt2560.bootloader.low_fuses=0xFF
 gt2560.bootloader.high_fuses=0xD8
-gt2560.bootloader.extended_fuses=0xFF
+gt2560.bootloader.extended_fuses=0xFD
 gt2560.bootloader.path=stk500v2
 gt2560.bootloader.file=stk500boot_v2_mega2560.hex
 gt2560.bootloader.unlock_bits=0x3F
@@ -45,9 +45,7 @@ gt2560.build.variant=mega
 The following lines were modified:
 
 * The name is modified to explicitly name the GT2560 Rev. A board. 
-* The upload.maximum_size is  increased to 262144, which is the actual size of the flash memory.
 * The upload.speed is changed to 57600, it will not communicate at a higher rate.
-* The bootloader.extended_fuses is changed to 0xFF, which is what is reported by avrdude on the board with stock firmware installed (CTC).
 
 No other changes were made to boards.txt
 
