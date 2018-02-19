@@ -2,6 +2,8 @@
 
 ## Arduino IDE
 
+An integrated development environment (IDE) allowing you to create, edit, compile, and upload code to Arduino boards and clones. My personal usage is limited to code compiling and uploading, as I prefer to edit outside of the IDE.
+
 ### Installation
 
 The version supplied by Debian Jessie is 1.0.5 and may be installed using the following command:
@@ -48,6 +50,18 @@ The following lines were modified:
 * The bootloader.extended_fuses is changed to 0xFF, which is what is reported by avrdude on the board with stock firmware installed (CTC).
 
 No other changes were made to boards.txt
+
+### Arduino usage
+
+I start it in a terminal using the following:
+
+```
+$ arduino &
+```
+
+When first used, select the now available board:
+
+  Tools > Board > GT2560 Rev. A w/ ATmega2560
 
 # Host Software
 
