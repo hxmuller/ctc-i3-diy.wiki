@@ -6,7 +6,7 @@ An integrated development environment (IDE) allowing you to create, edit, compil
 
 > AVRDUDE is an open source utility to download/upload/manipulate the ROM and EEPROM contents of AVR microcontrollers using the in-system programming technique (ISP).
 
-avrdude usage will be discussed separately in Firmware Blob Backup and Restore.
+avrdude usage will be discussed separately in [Firmware Blob Backup and Restore](https://github.com/hxmuller/ctc-i3-diy/wiki/Firmware-Blob-Backup-and-Restore).
 
 ### Installation
 
@@ -70,6 +70,17 @@ Then select the appropriate serial port,  modify the below per your local enviro
 
 ```
 Tools > Serial Port > /dev/ttyUSB0
+```
+
+To open the firmware sketch:
+
+```
+File > Open > [Navigate to firmware sketch (.ino file)] > Open
+```
+To compile and upload the sketch:
+
+```
+[Ctrl] U
 ```
 
 # Host Software
