@@ -28,6 +28,8 @@ ERROR: The item Names for 8 and 9 are switched.
 
 ERROR: Item 13 should be labeled power socket and switch, with wiring.
 
+ERROR: Item 18 specifications should read 4pin male 4pin female, qty should read 5
+
 ERROR: Item 29, 30, 32, and 33 misspelled Assembly in the Name field.
 
 ERROR: Item 31 is an LCD2004 with switch assembly, not an LED.
