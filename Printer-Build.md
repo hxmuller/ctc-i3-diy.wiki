@@ -78,3 +78,10 @@ OMISSION: The manual does not identify the routing path for the power cable betw
 
 Run the cable from the Left side frame, through the round hole at the top across the XZ frame and through the round hole at the top of the Right side frame, then connect the terminal connectors to the PSU as shown in Figure 17, and connect the other end to the 12V-24V socket on the controller board.
 
+# Attach Heated Bed/Y-axis Assembly (P Assembly) to Frame (page 11-12)
+
+Physically attach the P Assembly to the constructed frame using the instructions.
+
+ERROR: The manual incorrectly identifies Power cable (19) to connect stepper motor to control board. Use  a Dupont cable (18) instead. Do not connect to port 12 per the instructions, this is the Z-axis stepper motor port. Instead connect to the Y-axis stepper motor port.
+
+UNDER CONSTRUCTION - WORK STILL IN PROGRESS
