@@ -4,7 +4,7 @@ All information used in building, setup, and calibration of  the CTC I3 DIY 3d p
 
 # Computing platform
 
-The information contained in this wiki is specific to a Debian GNU/Linux (Jessie) amd64 installation. But much of it may apply to other computing platforms.
+The software setup and command information contained in this wiki is specific to a Debian GNU/Linux (Jessie) amd64 platform. But much of it may apply to other computing platforms.
 
 # Table of Contents
 
